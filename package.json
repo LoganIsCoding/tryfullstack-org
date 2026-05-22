@@ -1,0 +1,25 @@
+{
+  "name": "tryfullstack-org",
+  "version": "1.0.0",
+  "description": "CLI for publishing org challenge repos to FullStack Platform",
+  "type": "module",
+  "bin": {
+    "tryfullstack-org": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --target node18 --outDir dist",
+    "dev": "tsx src/index.ts"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "open": "^10.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
