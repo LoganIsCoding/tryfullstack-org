@@ -75,6 +75,7 @@ export async function publish(orgSlug: string) {
     console.log(`  ${files.length} files found.\n`);
 
     const config = loadConfig(cwd);
+    const challengeType = config.challengeType ?? 'bug_hunt';
 
     console.log('Publishing...');
     const challenge = await publishChallenge(cliToken, {
@@ -83,6 +84,7 @@ export async function publish(orgSlug: string) {
         challengeName,
         description,
         stack,
+        challengeType,
         files,
         config,
     });

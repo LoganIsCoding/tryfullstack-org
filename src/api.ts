@@ -17,6 +17,7 @@ export async function publishChallenge(cliToken: string, payload: {
     challengeName: string;
     description: string;
     stack: string[];
+    challengeType: string;
     files: { path: string; content: string }[];
     config: unknown;
 }) {
