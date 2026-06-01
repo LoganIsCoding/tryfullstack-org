@@ -1,6 +1,6 @@
 {
   "name": "tryfullstack-org",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "CLI for publishing org challenge repos to FullStack Platform",
   "type": "module",
   "bin": {
